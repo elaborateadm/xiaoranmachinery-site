@@ -54,6 +54,8 @@
 - [Spider Crane Selection Guide: Capacity, Reach and Outrigger Space | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/spider-crane-selection-guide/): Learn how to compare spider cranes by rated load, working radius, boom length, outrigger footprint, access wid
 - [Spider Crane vs Aerial Work Platform: Choose by the Job | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/spider-crane-vs-aerial-work-platform/): Compare material lifting with personnel access using XZ03C, XZ05A, GTJZ10 and HC0607EA specifications and a pr
 - [Winch Line Pull vs Rated Capacity: What the Numbers Mean](https://www.xiaoranmachinery.cn/insights/winch-line-pull-basics/): Line pull and rated capacity measure different things: rope force versus hook load at a radius. How to compare
+- [Spider Crane vs Telehandler for Indoor Work | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/spider-crane-vs-telehandler/): Compare hook lifting with fork lifting by reach geometry, folded size, ground bearing and power source for indoor jobs.
+- [Planning a Lift in a Confined Space: Access, Radius, Power | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/confined-space-lifting-plan/): Plan a confined-area lift by fixing the route and standing position, then checking the load chart, outrigger span and power source.
 
 ## Guides — Aerial Work Platforms
 - [Crawler Platforms Outdoors: Slope, Ground and Weather Limits](https://www.xiaoranmachinery.cn/insights/crawler-platform-outdoor-use/): Tracked crawler scissor lifts handle slopes, soft ground and weather that stop wheeled platforms. Gradeability
