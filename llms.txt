@@ -23,6 +23,9 @@
 - [Man-Portable Drilling Rig Terrain Fit | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/man-portable-rig-terrain/): where man-portable rigs fit by terrain, access width and crew size.
 - [Core Recovery Rate Improvement in Fractured Formations | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/core-recovery-rate-improvement/): practical settings and bit choices to raise core recovery in broken ground.
 
+- [NQ vs HQ vs PQ Core Size: Which Fits Your Program?](https://www.xiaoranmachinery.cn/insights/nq-hq-pq-core-size-selection/): Core size comparison by depth, rod weight, circulation and cost per metre, with a rig-matching table for exploration programs.
+- [Understanding Cost-per-Metre in Exploration Drilling](https://www.xiaoranmachinery.cn/insights/core-drilling-cost-per-meter/): Breakdown of six cost components, a worked cost-per-metre framework and rig-selection questions for core drilling programs.
+
 ## Guides — Water Well Drilling
 - [Borehole Development Steps: A Practical Guide | XIAORAN](https://www.xiaoranmachinery.cn/insights/borehole-development-steps/): Surging, air lifting, jetting, gravel pack, pump testing and disinfection: the steps that turn a drilled borehole into a working water well.
 - [FY300 vs FY400 vs FY500 Water Well Drilling Rig Comparison | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/fy300-fy400-fy500-water-well-drilling-rig-comparison/): FY300A/B, FY400 and FY500 compared: depth 300-500 m, hole diameter, engine power and air demand — with a spec table and free rig selector for your target depth.
