@@ -27,6 +27,8 @@
     "nq-hq-pq-core-size-selection",
     "core-drilling-cost-per-meter",
     "tracked-loader-track-life",
-    "loader-hydraulic-oil-care"
+    "loader-hydraulic-oil-care",
+    "spider-crane-outrigger-setpads",
+    "mini-crane-indoor-floor-loads"
   ]
 }
