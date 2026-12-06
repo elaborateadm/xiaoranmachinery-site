@@ -4,6 +4,7 @@
 
 - [Machinery Buyer Poll & Monthly Giveaway | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/poll/): Monthly one-question poll on real machinery sourcing pain points (price, configuration, lead time, after-sales). Vote and enter the draw for a free application consultation, wear-parts kit or export document review.
 - [机械买家投票与每月抽奖 | 小然机械](https://www.xiaoranmachinery.cn/zh/poll/): 每月一问的机械采购投票，投票即参与抽奖，奖品为免费选型咨询、易损件套装或出口单证审核。
+
 ## Products
 - [Exploration Drilling Rigs](https://www.xiaoranmachinery.cn/products/exploration-drilling-rigs/): wireline core rigs for mineral exploration, 200-1500 m depth (FDX200-FDX600, FD800-FD1500).
 - [Water Well Drilling Rigs](https://www.xiaoranmachinery.cn/products/water-well-drilling-rigs/): DTH and mud rotary rigs for household, farm, irrigation and geothermal wells (FY300A-FY500, XZ series).
@@ -27,6 +28,9 @@
 
 - [NQ vs HQ vs PQ Core Size: Which Fits Your Program?](https://www.xiaoranmachinery.cn/insights/nq-hq-pq-core-size-selection/): Core size comparison by depth, rod weight, circulation and cost per metre, with a rig-matching table for exploration programs.
 - [Understanding Cost-per-Metre in Exploration Drilling](https://www.xiaoranmachinery.cn/insights/core-drilling-cost-per-meter/): Breakdown of six cost components, a worked cost-per-metre framework and rig-selection questions for core drilling programs.
+
+- [Mineral Exploration Core Drill: A Buyer's Specification Guide](https://www.xiaoranmachinery.cn/insights/mineral-exploration-core-drill-buying-guide/): Spec a mineral exploration core drill: depth rating, rod size, core diameter, mast and power options. A practical buyer's checklist with figures.
+- [Pre-Purchase Factory Inspection Checklist for Drilling Rigs](https://www.xiaoranmachinery.cn/insights/pre-purchase-factory-inspection-rig/): Inspect a drilling rig before purchase: mast alignment, hydraulic function, pump output, rod fit and a documented acceptance test checklist.
 
 ## Guides — Water Well Drilling
 - [Borehole Development Steps: A Practical Guide | XIAORAN](https://www.xiaoranmachinery.cn/insights/borehole-development-steps/): Surging, air lifting, jetting, gravel pack, pump testing and disinfection: the steps that turn a drilled borehole into a working water well.
@@ -65,6 +69,9 @@
 - [Spider Crane vs Telehandler for Indoor Work | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/spider-crane-vs-telehandler/): Compare hook lifting with fork lifting by reach geometry, folded size, ground bearing and power source for indoor jobs.
 - [Planning a Lift in a Confined Space: Access, Radius, Power | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/confined-space-lifting-plan/): Plan a confined-area lift by fixing the route and standing position, then checking the load chart, outrigger span and power source.
 
+- [Spider Crane Outrigger Setpads: Ground Bearing and Sizing](https://www.xiaoranmachinery.cn/insights/spider-crane-outrigger-setpads/): Size spider crane outrigger setpads for slab and soft ground: reaction loads, pad area, mat material and settlement checks.
+- [Mini Crane Indoor Floor Loads: Slab Rating and Outrigger Reactions](https://www.xiaoranmachinery.cn/insights/mini-crane-indoor-floor-loads/): Check indoor slab capacity for mini crane lifts: distributed vs point loads, outrigger reactions, floor ratings and protection measures.
+
 ## Guides — Aerial Work Platforms
 - [Crawler Platforms Outdoors: Slope, Ground and Weather Limits](https://www.xiaoranmachinery.cn/insights/crawler-platform-outdoor-use/): Tracked crawler scissor lifts handle slopes, soft ground and weather that stop wheeled platforms. Gradeability, working-slope and access data compared.
 - [Electric Scissor Lift vs Crawler Platform for Indoor and Outdoor Work | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/electric-vs-crawler-scissor-lift-site-selection/): Choose between compact electric and crawler scissor lifts by floor conditions, access, working height and platform load.
@@ -75,6 +82,11 @@
 - [Scissor Lift Pre-Operation Checklist: What to Inspect Before the Platform Goes Up | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/scissor-lift-pre-op-checklist/): A practical daily inspection sequence for scissor lifts: ground and surface checks, structure, hydraulics, controls, function tests and the paperwork that…
 - [Scissor Lift Working Height vs Platform Height: Choosing the Right Model | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/scissor-lift-working-height-platform-height/): Understand the difference between working height and platform height, then compare load and chassis conditions.
 - [Planning Platform Height for Warehouse Racking Work](https://www.xiaoranmachinery.cn/insights/warehouse-awp-height-planning/): Match scissor lift platform height to racking levels, not ceiling height. Working-height math, load limits and indoor access for warehouse teams.
+- [Battery Charging Habits That Double Platform Battery Life](https://www.xiaoranmachinery.cn/insights/awp-battery-charging-habits/): Lead-acid platform batteries last twice as long at 50% discharge. Daily charging routine, watering schedule and storage settings for scissor lift packs.
+- [GTJZ10 vs GTJZ12 Scissor Platform: Task-by-Task Comparison](https://www.xiaoranmachinery.cn/insights/gtjz-scissor-model-compare/): GTJZ10 (12.0 m working height) and GTJZ12 (13.8 m) compared by task, specification, weight and floor loading, with an ordering decision checklist.
+
+- [Scissor Lift Price by Working Height: 6m, 10m and 14m Compared](https://www.xiaoranmachinery.cn/insights/scissor-lift-price-guide-by-height/): Compare scissor lift cost by working height: deck vs working height, platform size, drive type and power options that move the price. Buyer guide.
+- [Aerial Work Platform: Rent or Buy? A Break-Even Guide for Contractors](https://www.xiaoranmachinery.cn/insights/awp-rental-vs-purchase/): Decide whether to rent or buy a scissor lift or boom: utilization days, hidden hire costs, ownership expenses and a break-even method.
 
 ## Guides — General
 - [Machinery Export Packing Checklist for International Buyers | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/machinery-export-packing-checklist/): A practical checklist for transport dimensions, loading evidence, documents and spare parts in machinery exports.
@@ -85,15 +97,3 @@
 - [FAQ](https://www.xiaoranmachinery.cn/faq/): MOQ, payment terms, lead time, shipping, warranty, spare parts.
 - [Contact](https://www.xiaoranmachinery.cn/contact/): inquiry form, email and WhatsApp; replies within one business day.
 - [Facebook Page](https://www.facebook.com/profile.php?id=61591936822342): official company page.
-
-- Spider Crane Outrigger Setpads: Ground Bearing and Sizing: https://www.xiaoranmachinery.cn/insights/spider-crane-outrigger-setpads/ — Size spider crane outrigger setpads for slab and soft ground: reaction loads, pad area, mat material and settlement checks.
-- Mini Crane Indoor Floor Loads: Slab Rating and Outrigger Reactions: https://www.xiaoranmachinery.cn/insights/mini-crane-indoor-floor-loads/ — Check indoor slab capacity for mini crane lifts: distributed vs point loads, outrigger reactions, floor ratings and protection measures.
-
-- Spider Crane Outrigger Setpads: Ground Bearing and Sizing: https://www.xiaoranmachinery.cn/insights/spider-crane-outrigger-setpads/ — Size spider crane outrigger setpads for slab and soft ground: reaction loads, pad area, mat material and settlement checks.
-- Mini Crane Indoor Floor Loads: Slab Rating and Outrigger Reactions: https://www.xiaoranmachinery.cn/insights/mini-crane-indoor-floor-loads/ — Check indoor slab capacity for mini crane lifts: distributed vs point loads, outrigger reactions, floor ratings and protection measures.
-
-- Scissor Lift Price by Working Height: 6m, 10m and 14m Compared: https://www.xiaoranmachinery.cn/insights/scissor-lift-price-guide-by-height/ — Compare scissor lift cost by working height: deck vs working height, platform size, drive type and power options that move the price. Buyer guide.
-- Aerial Work Platform: Rent or Buy? A Break-Even Guide for Contractors: https://www.xiaoranmachinery.cn/insights/awp-rental-vs-purchase/ — Decide whether to rent or buy a scissor lift or boom: utilization days, hidden hire costs, ownership expenses and a break-even method.
-
-- Mineral Exploration Core Drill: A Buyer's Specification Guide: https://www.xiaoranmachinery.cn/insights/mineral-exploration-core-drill-buying-guide/ — Spec a mineral exploration core drill: depth rating, rod size, core diameter, mast and power options. A practical buyer's checklist with figures.
-- Pre-Purchase Factory Inspection Checklist for Drilling Rigs: https://www.xiaoranmachinery.cn/insights/pre-purchase-factory-inspection-rig/ — Inspect a drilling rig before purchase: mast alignment, hydraulic function, pump output, rod fit and a documented acceptance test checklist.
