@@ -37,7 +37,7 @@
 <div id="entryform">
 <div class="ptitle-row"><h2><span class="pstep">2</span>参与抽奖</h2><span class="pill">免费参加</span></div>
 <p class="psub">留下联系方式，中奖时方便联系您。WhatsApp 选填，但通知更快。</p>
-<form id="pollForm" action="https://formsubmit.co/sales@xiaoranmachinery.cn" method="POST">
+<form id="pollForm" action="https://formsubmit.io/send/sales@xiaoranmachinery.cn" method="POST">
 <input type="hidden" name="_subject" value="POLL ENTRY 中文 — 小然机械月度投票">
 <input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" style="display:none">
@@ -97,8 +97,8 @@
   if(!document.getElementById('voteLabel').value){alert('请先选择一个答案。');document.getElementById('poll').scrollIntoView({behavior:'smooth'});return;}
   var btn=document.getElementById('submitBtn'); btn.disabled=true; btn.textContent='提交中…';
   var payload={}; new FormData(f).forEach(function(v,k){payload[k]=v;});
-  fetch('https://formsubmit.co/ajax/sales@xiaoranmachinery.cn',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(payload)})
-   .then(function(r){return r.json();}).catch(function(){}).then(function(){
+  fetch('https://formsubmit.io/send/sales@xiaoranmachinery.cn',{method:'POST',mode:'no-cors',body:new FormData(f)})
+   .catch(function(){}).then(function(){
     document.getElementById('ticket').textContent='XR-CN-2026-12-'+String(Date.now()).slice(-4);
     document.getElementById('entryform').classList.add('pformhide');
     document.getElementById('psuccess').classList.add('show');

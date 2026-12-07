@@ -43,7 +43,7 @@
 <div id="entryform">
 <div class="ptitle-row"><h2><span class="pstep">2</span>Enter the draw</h2><span class="pill">Free to enter</span></div>
 <p class="psub">Leave your details so we can contact you if you win. A WhatsApp number is optional but faster — that is how we notify winners.</p>
-<form id="pollForm" action="https://formsubmit.co/sales@xiaoranmachinery.cn" method="POST">
+<form id="pollForm" action="https://formsubmit.io/send/sales@xiaoranmachinery.cn" method="POST">
 <input type="hidden" name="_subject" value="POLL ENTRY — XIAORAN monthly machinery poll">
 <input type="hidden" name="_captcha" value="false">
 <input type="text" name="_honey" style="display:none">
@@ -123,12 +123,9 @@
     btn.disabled=true; btn.textContent='Submitting…';
     var data=new FormData(f);
     var payload={}; data.forEach(function(v,k){payload[k]=v;});
-    fetch('https://formsubmit.co/ajax/sales@xiaoranmachinery.cn',{
-      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify(payload)
-    }).then(function(r){return r.json();}).then(function(j){
-      if(j && (j.success==='true'||j.success===true)) done(); else done();
-    }).catch(function(){ done(); });
+    fetch('https://formsubmit.io/send/sales@xiaoranmachinery.cn',{
+      method:'POST',mode:'no-cors',body:new FormData(f)
+    }).then(function(){ done(); }).catch(function(){ done(); });
     function done(){
       var n=String(Date.now()).slice(-4);
       document.getElementById('ticket').textContent='XR-2026-12-'+n;
