@@ -48,6 +48,8 @@
     "quick-coupler",
     "export-crate-skid-steer",
     "spider-crane-maintenance-interval",
-    "lifting-steel-beams-indoor"
+    "lifting-steel-beams-indoor",
+    "platform-lithium-upgrade",
+    "awp-wind-speed-limits"
   ]
 }
