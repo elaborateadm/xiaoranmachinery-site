@@ -90,7 +90,13 @@
 .gift-ico:after{content:"";position:absolute;left:5px;top:-4px;width:4px;height:19px;background:linear-gradient(90deg,#ff5a5a 0 33%,#fff 33% 66%,#ff5a5a 66% 100%)}
 </style>
   <script src="/assets/meta-pixel.js" defer></script>
-</head>
+    <style>
+    /* Brand banner slide: full artwork, no dark overlay, no copy */
+    .hero-slide.hero-brand-banner{background:#fff}
+    .hero-slide.hero-brand-banner:before{display:none}
+    .hero-brand-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center;background:#fff;padding:0}
+    </style>
+  </head>
 <body>
   <div class="topline"></div>
   <header>
@@ -117,8 +123,9 @@
         <article class="hero-slide" style="--slide-bg:url('/assets/hero/spider-crane-banner.webp')" aria-hidden="true"><div class="hero-inner"><div class="hero-copy">
           <div class="eyebrow">紧凑精密吊装</div><h2>强劲吊装能力。 <span>紧凑占地空间。</span></h2><p class="lead">履带式蜘蛛吊配备折叠支腿和伸缩吊臂，适用于玻璃安装、钢结构及受限空间吊装。</p><div class="actions"><a class="btn" href="#products" data-hero-filter="crane">查看蜘蛛吊 →</a><a class="btn secondary" href="#contact">获取报价</a></div><div class="trust"><div><i></i><span><b>3–10 T</b> 额定载荷</span></div><div><i></i><span><b>360°</b> 回转角度</span></div><div><i></i><span><b>紧凑</b> 履带底盘</span></div></div>
         </div></div></article>
+        <article class="hero-slide hero-brand-banner" aria-hidden="true"><img src="/assets/home/brand-banner.webp" srcset="/assets/home/brand-banner-960.webp 960w, /assets/home/brand-banner.webp 1920w" sizes="100vw" alt="晓然机械 XIAORAN MACHINERY - 您在中国值得信赖的机械合作伙伴。蜘蛛吊、剪叉升降平台、钻机、叉车、滑移装载机、挖掘装载机和玻璃吸盘吊。" width="1920" height="711" loading="lazy" decoding="async"></article>
       </div>
-      <div class="hero-controls"><div class="hero-arrows"><button class="hero-arrow" type="button" id="heroPrev" aria-label="Previous slide">‹</button><button class="hero-arrow" type="button" id="heroNext" aria-label="Next slide">›</button></div><div class="hero-dots" role="tablist" aria-label="Choose featured product"><button class="hero-dot active" type="button" data-slide="0" aria-label="设备 overview"></button><button class="hero-dot" type="button" data-slide="1" aria-label="勘探钻机s"></button><button class="hero-dot" type="button" data-slide="2" aria-label="滑移装载机s"></button><button class="hero-dot" type="button" data-slide="3" aria-label="Aerial platforms"></button><button class="hero-dot" type="button" data-slide="4" aria-label="蜘蛛吊s"></button></div></div><div class="hero-progress run" id="heroProgress"></div>
+      <div class="hero-controls"><div class="hero-arrows"><button class="hero-arrow" type="button" id="heroPrev" aria-label="Previous slide">‹</button><button class="hero-arrow" type="button" id="heroNext" aria-label="Next slide">›</button></div><div class="hero-dots" role="tablist" aria-label="Choose featured product"><button class="hero-dot active" type="button" data-slide="0" aria-label="设备 overview"></button><button class="hero-dot" type="button" data-slide="1" aria-label="勘探钻机s"></button><button class="hero-dot" type="button" data-slide="2" aria-label="滑移装载机s"></button><button class="hero-dot" type="button" data-slide="3" aria-label="Aerial platforms"></button><button class="hero-dot" type="button" data-slide="4" aria-label="蜘蛛吊s"></button><button class="hero-dot" type="button" data-slide="5" aria-label="公司品牌概览"></button></div></div><div class="hero-progress run" id="heroProgress"></div>
     </section>
     <section class="category-deck" aria-label="产品 categories"><div class="category-deck-inner">
       <a class="category-tile" href="/zh/products/exploration-drilling-rigs/"><img src="/assets/exploration/FDX600.webp" alt="XIAORAN FDX600 履带式全液压勘探钻机 — 深孔岩芯钻探设备" width="1193" height="1318" loading="lazy" decoding="async"><span><small>01 · 岩芯勘探</small>勘探钻机 →</span></a>
@@ -127,9 +134,7 @@
       <a class="category-tile spider-category" href="/zh/products/spider-cranes/"><img src="/assets/spider/XZ05A-folded.webp" alt="XZ05A crawler spider crane" width="1600" height="983" loading="lazy" decoding="async"><span><small>04 · 精密吊装</small>蜘蛛吊 →</span></a>
     </div></section>
     <section class="proof-strip" aria-label="XIAORAN capabilities"><div class="proof-grid"><div class="proof-item"><b>15+</b><span>设备型号</span></div><div class="proof-item"><b>1,500 m</b><span>最大 NTW 钻深</span></div><div class="proof-item"><b>4</b><span>核心产品类别</span></div><div class="proof-item"><b>全球</b><span>出口与交付支持</span></div></div></section>
-    <section class="brand-banner-band" aria-label="晓然机械品牌概览" style="margin:0;padding:14px 0;background:#fff;line-height:0;text-align:center">
-      <img src="/assets/home/brand-banner.webp" srcset="/assets/home/brand-banner-960.webp 960w, /assets/home/brand-banner.webp 1920w" sizes="100vw" alt="晓然机械 XIAORAN MACHINERY - 您在中国值得信赖的机械合作伙伴。蜘蛛吊、剪叉升降平台、钻机、叉车、滑移装载机、挖掘装载机和玻璃吸盘吊。" width="1920" height="711" loading="lazy" decoding="async" style="display:inline-block;max-width:100%;height:auto;border-radius:6px">
-    </section>
+    
     <section class="proof-section" id="factory"><div class="wrap">
       <div class="section-head"><div><div class="kicker">制造实力</div><h2>看得见的制造与品质。</h2></div><p>从原材料准备、零部件管理，到加工、装配和最终检验，为设备交付提供生产支持。</p></div>
       <div class="factory-gallery">
