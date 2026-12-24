@@ -6,7 +6,7 @@ document.documentElement.classList.add('js');(()=>{const body=document.body;cons
  const brand=$('header .nav .brand'),logo=brand?.querySelector('img');
  if(logo){
  const img=new Image();img.alt='XIAORAN MACHINERY';img.className=logo.className;
- img.onload=()=>{brand.classList.add('xr-wordmark');logo.replaceWith(img);brand.setAttribute('aria-label','XIAORAN MACHINERY')};img.src='/assets/xr-wordmark.png';
+ img.onload=()=>{brand.classList.add('xr-wordmark');logo.replaceWith(img);brand.setAttribute('aria-label','XIAORAN MACHINERY')};img.src='/assets/xr-wordmark.webp';
  }
  all('a[href^="https://wa.me/?text="]').forEach(a=>{a.href=a.href.replace('wa.me/?','wa.me/8615668159010?')});
  all('.floating-contact a').forEach(a=>{if(!a.hasAttribute('aria-label')) a.setAttribute('aria-label',a.textContent.trim()||'WhatsApp')});
