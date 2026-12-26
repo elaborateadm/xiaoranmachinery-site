@@ -8,6 +8,12 @@ document.documentElement.classList.add('js');(()=>{const body=document.body;cons
  const img=new Image();img.alt='XIAORAN MACHINERY';img.className=logo.className;
  img.onload=()=>{brand.classList.add('xr-wordmark');logo.replaceWith(img);brand.setAttribute('aria-label','XIAORAN MACHINERY')};img.src='/assets/xr-wordmark.webp';
  }
+ /* Footer identity: use the same wordmark as the header on every page */
+ all('footer .brand').forEach(foot=>{
+  const old=foot.querySelector('img');if(!old)return;
+  const img=new Image();img.alt='XIAORAN MACHINERY';img.className='xr-footer-wordmark';
+  img.onload=()=>{old.replaceWith(img);foot.classList.add('xr-wordmark-footer')};img.src='/assets/xr-wordmark.webp';
+ });
  all('a[href^="https://wa.me/?text="]').forEach(a=>{a.href=a.href.replace('wa.me/?','wa.me/8615668159010?')});
  all('.floating-contact a').forEach(a=>{if(!a.hasAttribute('aria-label')) a.setAttribute('aria-label',a.textContent.trim()||'WhatsApp')});
  const model=$('.model-whatsapp-cta'),quick=$('.floating-contact .whatsapp');if(model&&quick&&model.href.startsWith('https://wa.me/8615668159010'))quick.href=model.href;
