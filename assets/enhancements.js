@@ -18,7 +18,15 @@ document.documentElement.classList.add('js');(()=>{const body=document.body;cons
  all('.floating-contact a').forEach(a=>{if(!a.hasAttribute('aria-label')) a.setAttribute('aria-label',a.textContent.trim()||'WhatsApp')});
  const model=$('.model-whatsapp-cta'),quick=$('.floating-contact .whatsapp');if(model&&quick&&model.href.startsWith('https://wa.me/8615668159010'))quick.href=model.href;
  /* Side rail: phone, email, QR panel and back-to-top, keeping the existing WhatsApp/Facebook links */
- const rail=$('.floating-contact');
+ let rail=$('.floating-contact');
+ /* Newer article templates ship no side rail: create the same baseline one */
+ if(!rail&&document.querySelector('footer')){
+  rail=document.createElement('aside');rail.className='floating-contact';rail.setAttribute('aria-label','Quick contact');
+  const base=(cls,href,label,d)=>{const a=document.createElement('a');a.className='float-btn '+cls;a.href=href;a.target='_blank';a.rel='noopener noreferrer';a.setAttribute('aria-label',label);a.innerHTML='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="'+d+'"/></svg><span>'+label+'</span>';return a};
+  rail.append(base('whatsapp','https://wa.me/8615668159010?text=Hello%2C%20I%20am%20interested%20in%20your%20machines.','WhatsApp','M12.04 2a9.84 9.84 0 0 0-8.43 14.9L2.2 22l5.23-1.37A9.98 9.98 0 1 0 12.04 2Zm5.8 14.1c-.25.72-1.46 1.34-2.03 1.42-.52.08-1.18.11-1.9-.12-.44-.14-1-.32-1.72-.63-3.02-1.3-4.99-4.34-5.14-4.54-.15-.2-1.23-1.64-1.23-3.13s.78-2.22 1.06-2.52c.28-.3.61-.37.82-.37h.59c.19 0 .44-.07.69.52.25.6.84 2.05.91 2.2.08.15.13.33.03.53-.1.2-.15.33-.3.5-.15.18-.32.39-.45.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.67 2.09 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.08.18-.2.76-.89.96-1.19.2-.3.4-.25.68-.15.28.1 1.77.84 2.08.99.3.15.5.22.58.35.07.12.07.72-.18 1.44Z'),
+             base('facebook','https://www.facebook.com/profile.php?id=61591936822342','Facebook','M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.04V9.41c0-3.02 1.8-4.7 4.54-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.5c-1.5 0-1.96.93-1.96 1.89v2.26h3.32l-.53 3.49h-2.8V24C19.62 23.1 24 18.1 24 12.07z'));
+  document.body.append(rail);
+ }
  if(rail&&!rail.querySelector('.xr-to-top')){
   const I={
    phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/>',
