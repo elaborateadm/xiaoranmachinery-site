@@ -242,3 +242,29 @@ body footer .brand.xr-wordmark-footer{display:inline-flex;align-items:center;bac
 body footer .brand.xr-wordmark-footer img{width:100%!important;height:auto!important;max-width:none!important;max-height:none!important;object-fit:contain!important;border:0!important;border-radius:0!important;box-shadow:none!important}
 body footer .brand.xr-wordmark-footer span{display:none!important}
 @media(max-width:620px){body footer .brand.xr-wordmark-footer{width:180px}}
+/* Side rail: flat blue square buttons, QR panel and back-to-top (reference-style) */
+body .floating-contact{position:fixed!important;right:0!important;left:auto!important;top:50%!important;bottom:auto!important;transform:translateY(-50%)!important;display:flex!important;flex-direction:column!important;align-items:flex-end!important;gap:10px!important;width:auto!important;z-index:125!important}
+body .floating-contact .float-btn{width:60px!important;height:56px!important;min-height:56px!important;border-radius:10px 0 0 10px!important;display:grid!important;place-items:center!important;padding:0!important;border:0!important;background:#0064b6!important;color:#fff!important;box-shadow:-4px 4px 14px rgba(161,210,255,.85)!important;position:relative!important;cursor:pointer;transition:background .2s ease,transform .2s ease!important}
+body .floating-contact .float-btn:is(:hover,:focus-visible){background:#006bc5!important;transform:translateX(-3px)!important}
+body .floating-contact .float-btn.whatsapp{background:#087949!important}
+body .floating-contact .float-btn.whatsapp:is(:hover,:focus-visible){background:#0a8a53!important}
+body .floating-contact .float-btn.qr-trigger{background:#006bc5!important}
+body .floating-contact .float-btn span{display:none!important}
+body .floating-contact .float-btn svg{width:27px!important;height:27px!important;position:static!important;transform:none!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round;stroke-linejoin:round}
+body .floating-contact .float-btn.xr-solid svg{fill:currentColor!important;stroke:none!important}
+body .floating-contact .float-btn:is(:hover,:focus-visible):after{content:attr(aria-label);position:absolute;right:70px;top:50%;transform:translateY(-50%);white-space:nowrap;padding:9px 13px;color:#fff;background:#081e35;border-radius:5px;font-size:13px;box-shadow:0 6px 18px #00193833}
+body .floating-contact .xr-to-top{margin-top:14px!important;margin-right:auto!important;width:48px!important;height:44px!important;min-height:44px!important;border-radius:8px 0 0 8px!important}
+html[dir=rtl] .floating-contact .xr-to-top{margin-right:0!important}
+body .floating-contact .xr-to-top svg{width:22px!important;height:22px!important;stroke-width:2.2!important}
+body .floating-contact .xr-qr-panel{display:none;position:absolute;right:70px;width:182px;padding:14px 14px 12px;background:#fff;border-radius:12px;box-shadow:0 12px 34px rgba(4,35,70,.26);text-align:center;color:#102f52;z-index:2}
+body .floating-contact .xr-qr-panel.open{display:block}
+body .floating-contact .xr-qr-panel img{width:150px;height:150px;object-fit:contain;display:block;margin:0 auto 8px;border:0!important;border-radius:0!important;box-shadow:none!important}
+body .floating-contact .xr-qr-panel strong{display:block;font-size:14px;line-height:1.3}
+body .floating-contact .xr-qr-panel small{display:block;margin-top:5px;font-size:11px;line-height:1.4;color:#697889}
+@media(max-width:700px){body .floating-contact{gap:8px!important}
+ body .floating-contact .float-btn{width:50px!important;height:48px!important;min-height:48px!important}
+ body .floating-contact .float-btn svg{width:23px!important;height:23px!important}
+ body .floating-contact .xr-to-top{width:42px!important;height:38px!important;min-height:38px!important}
+ body .floating-contact .xr-qr-panel{right:58px;width:160px}
+ body .floating-contact .xr-qr-panel img{width:130px;height:130px}}
+@media(prefers-reduced-motion:reduce){body .floating-contact .float-btn{transition:none!important}}

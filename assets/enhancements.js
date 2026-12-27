@@ -17,6 +17,32 @@ document.documentElement.classList.add('js');(()=>{const body=document.body;cons
  all('a[href^="https://wa.me/?text="]').forEach(a=>{a.href=a.href.replace('wa.me/?','wa.me/8615668159010?')});
  all('.floating-contact a').forEach(a=>{if(!a.hasAttribute('aria-label')) a.setAttribute('aria-label',a.textContent.trim()||'WhatsApp')});
  const model=$('.model-whatsapp-cta'),quick=$('.floating-contact .whatsapp');if(model&&quick&&model.href.startsWith('https://wa.me/8615668159010'))quick.href=model.href;
+ /* Side rail: phone, email, QR panel and back-to-top, keeping the existing WhatsApp/Facebook links */
+ const rail=$('.floating-contact');
+ if(rail&&!rail.querySelector('.xr-to-top')){
+  const I={
+   phone:'<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/>',
+   mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 6 10 7 10-7"/>',
+   qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3h-3zM20 14v3M14 20h3M20 20h1"/>',
+   up:'<path d="M12 19V5M5 12l7-7 7 7"/>'
+  };
+  const icon=d=>'<svg viewBox="0 0 24 24" aria-hidden="true">'+d+'</svg>';
+  const link=(href,cls,label,d)=>{const a=document.createElement('a');a.className='float-btn '+cls;a.href=href;a.setAttribute('aria-label',label);a.innerHTML=icon(d);if(/^https?:/.test(href)){a.target='_blank';a.rel='noopener noreferrer'}return a};
+  const anchor=rail.querySelector('.whatsapp')||rail.firstChild;
+  rail.insertBefore(link('tel:+8615668159010','xr-phone','Call us +86 156 6815 9010',I.phone),anchor);
+  rail.insertBefore(link('mailto:sales@xiaoranmachinery.cn','xr-mail','Email sales@xiaoranmachinery.cn',I.mail),rail.querySelector('.whatsapp')||anchor);
+  all('.floating-contact .whatsapp,.floating-contact .facebook').forEach(a=>a.classList.add('xr-solid'));
+  const qr=document.createElement('button');qr.type='button';qr.className='float-btn qr-trigger';qr.setAttribute('aria-label','Scan our QR code to contact us');qr.setAttribute('aria-expanded','false');qr.innerHTML=icon(I.qr);
+  const panel=document.createElement('div');panel.className='xr-qr-panel';panel.innerHTML='<img src="/assets/home/wechat-qr.webp" alt="QR code for the XIAORAN contact page" width="150" height="150"><strong>Scan to contact us</strong><small>WhatsApp · Email · Inquiry form</small>';
+  rail.append(qr,panel);
+  const closeQr=()=>{panel.classList.remove('open');qr.setAttribute('aria-expanded','false')};
+  qr.addEventListener('click',e=>{e.stopPropagation();const open=!panel.classList.contains('open');closeQr();if(open){panel.style.top=qr.offsetTop-40+'px';panel.classList.add('open');qr.setAttribute('aria-expanded','true')}});
+  document.addEventListener('click',e=>{if(!panel.contains(e.target))closeQr()});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeQr()});
+  const top=document.createElement('button');top.type='button';top.className='float-btn xr-to-top';top.setAttribute('aria-label','Back to top');top.innerHTML=icon(I.up);
+  top.addEventListener('click',()=>scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
+  rail.append(top);
+ }
  const nav=$('header .nav nav'),mobile=$('header .nav .menu,header .nav .mobile');
  if(nav&&mobile){mobile.setAttribute('aria-expanded','false');new MutationObserver(()=>mobile.setAttribute('aria-expanded',String(nav.classList.contains('open')))).observe(nav,{attributes:true,attributeFilter:['class']});document.addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');nav.querySelectorAll('details').forEach(d=>d.open=false)}})}
  const hero=$('.hero-overview');if(!hero)return;
