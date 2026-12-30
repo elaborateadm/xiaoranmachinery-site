@@ -72,6 +72,8 @@
     "groundwater-inflow-core-holes",
     "core-shed-orientation-logging",
     "seasonal-water-table-planning",
-    "borehole-diameter-pump-fit"
+    "borehole-diameter-pump-fit",
+    "elevator-transport-scissor",
+    "awp-load-chart-reading"
   ]
 }
