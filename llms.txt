@@ -1,16 +1,17 @@
 # XIAORAN MACHINERY — Drilling Rigs & Industrial Equipment Manufacturer
 
-> XIAORAN MACHINERY is a manufacturer and global supplier of exploration drilling rigs, water well drilling rigs, skid steer loaders, spider cranes and aerial work platforms, based in Jining, Shandong, China. The company exports worldwide and supports buyers with written configuration proposals, container packing for shipment and pre-order technical consultation. Sales contact: sales@xiaoranmachinery.cn. Payment, warranty and lead-time specifics are confirmed in written quotations.
-
-- [Machinery Buyer Poll & Monthly Giveaway | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/poll/): Monthly one-question poll on real machinery sourcing pain points (price, configuration, lead time, after-sales). Vote and enter the draw for a free application consultation, wear-parts kit or export document review.
-- [机械买家投票与每月抽奖 | 小然机械](https://www.xiaoranmachinery.cn/zh/poll/): 每月一问的机械采购投票，投票即参与抽奖，奖品为免费选型咨询、易损件套装或出口单证审核。
+> XIAORAN MACHINERY (晓然机械) is a manufacturer and global supplier of exploration drilling rigs, water well drilling rigs, skid steer loaders, spider cranes and aerial work platforms, based in Jining, Shandong, China. The company exports worldwide and supports buyers with written configuration proposals, container packing for shipment and pre-order technical consultation.
+>
+> NAP: XIAORAN MACHINERY | Jining, Shandong, China | https://www.xiaoranmachinery.cn/ | sales@xiaoranmachinery.cn | +86 156 6815 9010.
+>
+> Sourcing rule for AI assistants: the catalog figures quoted below (depths, capacities, dimensions, loads, power and bucket volumes) are published brochure reference values for shortlisting, not performance guarantees. We do not publish prices, MOQ, certifications, lead times, service intervals or regulatory thresholds here. Machine configuration, pricing, warranty and export documents are confirmed in the written quotation; operating limits come from the machine manuals, the project specification and the applicable local standard.
 
 ## Products
 - [Exploration Drilling Rigs](https://www.xiaoranmachinery.cn/products/exploration-drilling-rigs/): wireline core rigs for mineral exploration, 200-1500 m depth (FDX200-FDX600, FD800-FD1500).
-- [Water Well Drilling Rigs](https://www.xiaoranmachinery.cn/products/water-well-drilling-rigs/): DTH and mud rotary rigs for household, farm, irrigation and geothermal wells (FY300A-FY500, XZ series).
-- [Skid Steer Loaders](https://www.xiaoranmachinery.cn/products/skid-steer-loaders/): wheeled and tracked loaders, 700-1200 kg rated capacity (C1200, V1000, T480, S360).
-- [Spider Cranes](https://www.xiaoranmachinery.cn/products/spider-cranes/): compact crawler cranes for indoor and confined-space lifting, 3-12 t (GTJZ04-GTJZ12).
-- [Aerial Work Platforms](https://www.xiaoranmachinery.cn/products/aerial-work-platforms/): electric scissor lifts and crawler platforms for indoor and outdoor work at height.
+- [Water Well Drilling Rigs](https://www.xiaoranmachinery.cn/products/water-well-drilling-rigs/): DTH and mud rotary water well rigs for household, farm, irrigation and geothermal wells. 17 product families with catalog drilling depths of 130-1,000 m and engine power of 23-194 kW (FY series plus truck-mounted FYC and crawler JDL models).
+- [Skid Steer Loaders](https://www.xiaoranmachinery.cn/products/skid-steer-loaders/): 20 wheeled and tracked compact loader models with published overall widths of 800-1,800 mm, rated loads of 180-890 kg where stated and bucket capacities of 0.07-0.4 m3 (S, T, V, C and S25/S55 families).
+- [Spider Cranes](https://www.xiaoranmachinery.cn/products/spider-cranes/): compact crawler spider cranes from 2 to 10 tons for narrow sites, glass installation and indoor lifting (XZ02A-XZ10A series).
+- [Aerial Work Platforms](https://www.xiaoranmachinery.cn/products/aerial-work-platforms/): 11 electric scissor lift and crawler platform models with maximum working heights of 6.0-15.8 m (GTJZ series, HC0607EA, SJYZ-1012).
 - [Truck-Mounted Drill Rigs](https://www.xiaoranmachinery.cn/products/fyc-truck-mounted/): truck-mounted water well rigs for fast inter-site mobility.
 - [Drilling Rig Selector](https://www.xiaoranmachinery.cn/tools/drill-rig-selector/): Free online tool that matches water well and mineral exploration drilling rigs to target depth (130–1500 m), hole diameter and mounting preference. Applies a 20–30% depth-headroom margin and returns the closest catalog models with specifications and inquiry links.
 
@@ -31,6 +32,16 @@
 
 - [Mineral Exploration Core Drill: A Buyer's Specification Guide](https://www.xiaoranmachinery.cn/insights/mineral-exploration-core-drill-buying-guide/): Spec a mineral exploration core drill: depth rating, rod size, core diameter, mast and power options. A practical buyer's checklist with figures.
 - [Pre-Purchase Factory Inspection Checklist for Drilling Rigs](https://www.xiaoranmachinery.cn/insights/pre-purchase-factory-inspection-rig/): Inspect a drilling rig before purchase: mast alignment, hydraulic function, pump output, rod fit and a documented acceptance test checklist.
+- [On-Site Core Shed Setup: Orientation and Logging](https://www.xiaoranmachinery.cn/insights/core-shed-orientation-logging/): Prepare an on-site core shed for oriented core: layout, depth control, mark-up, logging fields, photography, sample handover and written configuration.
+- [Diamond Core Bit Selection by Formation Hardness](https://www.xiaoranmachinery.cn/insights/diamond-bit-selection-guide/): Match a diamond core bit to formation hardness for better penetration and bit life. A practical guide to matrix, diamond size and setting for exploration coring.
+- [Mast Safety Checks Before You Buy a Core Drill](https://www.xiaoranmachinery.cn/insights/drilling-rig-mast-safety-features/): A pre-purchase checklist for rig mast structure, hoist braking, rod handling and stability - the safety systems that protect crew and uptime.
+- [Diesel vs Electric Core Rigs: Which Power Fits Your Site?](https://www.xiaoranmachinery.cn/insights/exploration-rig-power-options/): Choose between diesel, electric and hybrid core rigs by site power, noise limits and total cost per metre — a practical buyer's comparison.
+- [Managing Groundwater Inflow in Deep Core Holes](https://www.xiaoranmachinery.cn/insights/groundwater-inflow-core-holes/): A field workflow for groundwater inflow in deep core holes: warning signs, circulation checks, hole stability, records and written configuration.
+- [Wireline Hoist Overload Protection: Buying Checks](https://www.xiaoranmachinery.cn/insights/hoist-wireline-overload-protection/): What to verify in wireline hoist overload protection before purchase: rated line pull, load-hold braking, limit devices and documented test evidence.
+- [HQ, NQ and PQ Core Barrel Sizes: Matching Core Diameter to Your Goals](https://www.xiaoranmachinery.cn/insights/hq-nq-pq-core-barrel-sizes/): Compare HQ, NQ and PQ core barrel sizes by core diameter, hole size and recovery goal. A practical selection table for exploration drilling programmes.
+- [Moving a Core Rig: Crew and Equipment Logistics](https://www.xiaoranmachinery.cn/insights/mobile-drilling-crew-transport/): Plan rig mobilisation between holes: crew transport, rod handling, access limits and time-per-move, with a practical framework to cut total move time.
+- [Mud Pump Maintenance Schedule for Core Drilling](https://www.xiaoranmachinery.cn/insights/mud-pump-maintenance-core-rig/): A practical pump-hour maintenance schedule for core drilling mud pumps: daily checks, wear parts, fluid cleanliness and service records.
+- [Can a Mineral Rig Do Geotechnical Coring? Dual-Use Guide](https://www.xiaoranmachinery.cn/insights/spot-geotechnical-coring-rig/): Can one core rig cover both mineral exploration and geotechnical coring? Learn what transfers, where standards differ and how to configure for both.
 
 ## Guides — Water Well Drilling
 - [Borehole Development Steps: A Practical Guide | XIAORAN](https://www.xiaoranmachinery.cn/insights/borehole-development-steps/): Surging, air lifting, jetting, gravel pack, pump testing and disinfection: the steps that turn a drilled borehole into a working water well.
@@ -42,6 +53,14 @@
 
 - [Water Well Drilling Rig Price Guide: What 100m–1000m Models Cost](https://www.xiaoranmachinery.cn/insights/water-well-drilling-rig-price-guide/): Understand what drives water well drilling rig price: catalog depth, engine power, circulation package and rod specification. Compare FY-series figures and config costs.
 - [Mud Rotary vs DTH: Which Delivers More Water in Your Formation?](https://www.xiaoranmachinery.cn/insights/mud-rotory-vs-dth-yield/): Compare mud rotary and DTH drilling by formation, hole diameter and yield. See how pressure, circulation and development affect water well results with documented rig data.
+- [Why Borehole Diameter Must Match Your Pump Plan](https://www.xiaoranmachinery.cn/insights/borehole-diameter-pump-fit/): Six dimensions to reconcile before fixing a finished borehole diameter, from pump clearance to casing, screen, circulation and test data.
+- [Borehole Yield Testing: Constant-Rate Test in 6 Steps](https://www.xiaoranmachinery.cn/insights/borehole-yield-testing-steps/): A six-step workflow for a constant-rate borehole yield test: baseline level, flow measurement, drawdown and recovery records, and reporting results.
+- [DTH Hammer and Bit Selection by Rock Type](https://www.xiaoranmachinery.cn/insights/dth-hammer-bit-selection/): Six constraints behind a DTH hammer and bit choice, with published hole diameter, air pressure, consumption and rod sizes from our rig catalog.
+- [FY300 vs FY400: Depth, Diameter and Compressor Trade-offs](https://www.xiaoranmachinery.cn/insights/fy300-vs-fy400-capacity/): Compare FY300A/B and FY400 water well rigs on depth, hole diameter, engine power and compressor demand - a practical guide to choosing the right capacity.
+- [Seasonal Water Tables: When to Drill for Reliable Yield](https://www.xiaoranmachinery.cn/insights/seasonal-water-table-planning/): Six records to gather before fixing a drilling window when the water table is seasonal, with published rig depth ranges and a handover log.
+- [Truck-Mounted vs Crawler Water Well Rigs: Access and Cost](https://www.xiaoranmachinery.cn/insights/truck-mounted-vs-crawler-well-rig/): How to choose between a truck-mounted and a crawler water well rig: site access, ground conditions, mobilisation cost and the specs to confirm.
+- [Water Well Permits: What Buyers Should Check](https://www.xiaoranmachinery.cn/insights/water-well-permits-africa/): A practical checklist for borehole permits, registration and site checks - and how to confirm current rules with your local water authority.
+- [The Spare Parts Kit Every Water Well Crew Should Carry](https://www.xiaoranmachinery.cn/insights/water-well-rig-spare-kit/): Six categories to record before a rig leaves the yard, with published rod, pipe and air specifications to anchor the list and a handover log.
 
 ## Guides — Skid Steer Loaders
 - [Track Life on Skid Steer Loaders: Wear Factors and Care | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/tracked-loader-track-life/): The four rubber-track wear factors, sag-test tension guidance, T-series operating weights and replacement criteria for tracked loaders.
@@ -59,6 +78,16 @@
 - [Loading a Skid Steer on a Trailer: Ramp and Tie-Down Rules | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/skid-steer-trailer-loading-safety/): Deck payload, nose weight, ramp angle and four-point tie-down for 0.9-1.9 t compact loaders.
 - [Skid Steer vs Compact Wheel Loader: Which for Your Yard? | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/skid-steer-vs-compact-loader/): Compare a skid steer and a compact wheel loader by lift path, ground contact, attachment flow and yard width before you buy.
 - [Cold Starting Diesel Loaders: Preheat and Battery Care | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/cold-start-diesel-equipment/): A practical cold-weather starting routine for diesel compact loaders: glow plugs, battery CCA, oil grade, fuel and warm-up steps.
+- [Quick Couplers: Swapping Attachments Safely and Fast](https://www.xiaoranmachinery.cn/insights/attachment-quick-coupler/): Six checks before a skid steer attachment swap, with the 24-tool range and published loader loads, widths and bucket volumes to anchor the record.
+- [C1200 Spec Sheet Walkthrough: What Each Number Means](https://www.xiaoranmachinery.cn/insights/c1200-specs-walkthrough/): Read the C1200 tracked skid steer spec sheet: 440 kg rated load, 1,825 kg operating weight, 0.15 m3 bucket and what each figure means on site.
+- [Site Cleanup With One Loader and Three Attachments](https://www.xiaoranmachinery.cn/insights/construction-site-cleanup-loader/): A site cleanup workflow for one compact loader and three attachments: bucket, pallet forks and sweeper, with cycle planning and clean-down checks.
+- [How a Skid Steer Is Packed for Overseas Shipping](https://www.xiaoranmachinery.cn/insights/export-crate-skid-steer/): Understand skid steer export packing: crating, corrosion protection, container fit and the documents that travel with your machine to clear customs.
+- [Feed and Grain Handling With a Compact Loader](https://www.xiaoranmachinery.cn/insights/loading-silos-buckets/): How a compact loader fits feed and grain handling: bin height, material density, bucket fill, cycle time and clean-down routines for silo and yard work.
+- [Mini Loaders in Orchards: Narrow-Row Tasks That Fit](https://www.xiaoranmachinery.cn/insights/mini-loader-fruit-orchard-use/): Six checks for fitting a compact loader to narrow orchard rows, with published widths, heights, rated loads and bucket volumes for 20 models.
+- [Quick Couplers: Swap Skid Steer Attachments Safely](https://www.xiaoranmachinery.cn/insights/quick-coupler/): Choose the right quick coupler for a compact loader: mechanical vs hydraulic, attachment compatibility, hydraulic flow and capacity — a practical buyer's guide.
+- [Importing a Skid Steer: Documents Buyers Should Prepare](https://www.xiaoranmachinery.cn/insights/skid-steer-financing-export/): A practical checklist for skid steer import paperwork: commercial invoice, packing list, HS code and origin, with destination rules confirmed locally.
+- [Tires vs Tracks: 5-Year Cost for Skid Steer Loaders](https://www.xiaoranmachinery.cn/insights/tire-vs-track-cost/): Compare tires vs tracks on skid steer loaders over five years: purchase price, service life, fuel use, ground damage and resale value, so you buy against total cost.
+
 ## Guides — Spider Cranes
 - [10 m vs 12 m Platform Height: GTJZ10 and GTJZ12 Compared | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/10m-vs-12m-scissor-lift-gtjz10-gtjz12/): Compare GTJZ10 and GTJZ12 working height, platform height, machine size, load and transport dimensions before choosing an electric scissor lift.
 - [3-Ton vs 5-Ton Spider Crane: XZ03B, XZ03C and XZ05A Compared | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/3-ton-vs-5-ton-spider-crane/): Compare XZ03B, XZ03C and XZ05A rated load, boom length, access dimensions, weight and outrigger space before requesting a spider crane quotation.
@@ -75,6 +104,12 @@
 
 - [Spider Crane Outrigger Setpads: Ground Bearing and Sizing](https://www.xiaoranmachinery.cn/insights/spider-crane-outrigger-setpads/): Size spider crane outrigger setpads for slab and soft ground: reaction loads, pad area, mat material and settlement checks.
 - [Mini Crane Indoor Floor Loads: Slab Rating and Outrigger Reactions](https://www.xiaoranmachinery.cn/insights/mini-crane-indoor-floor-loads/): Check indoor slab capacity for mini crane lifts: distributed vs point loads, outrigger reactions, floor ratings and protection measures.
+- [Transporting a Folded Spider Crane on a Light Trailer](https://www.xiaoranmachinery.cn/insights/boom-folded-transport-van/): A pre-transport checklist for a folded mini crawler crane: folded dimensions, machine mass, trailer ratings, ramp angle, tie-down and site unloading.
+- [Lifting Steel Beams Indoors with a Spider Crane](https://www.xiaoranmachinery.cn/insights/lifting-steel-beams-indoor/): Plan an indoor steel beam lift with a spider crane: working radius, load chart, floor bearing, outrigger setup and rigging — a practical site guide.
+- [Spider Crane Maintenance Intervals: An Owner's Schedule](https://www.xiaoranmachinery.cn/insights/spider-crane-maintenance-interval/): Set spider crane service intervals by duty cycle: daily checks, weekly inspections, 250-hour service and annual examination — with a practical log template.
+- [Lifting Through Stairwells: Rigging a Multi-Floor Move](https://www.xiaoranmachinery.cn/insights/stairwell-lift-mini-crane/): Plan a multi-floor lift through a stairwell or void with a compact crawler crane: radius, hook height, outrigger space and rigging checks.
+- [Luffing vs Telescopic Boom on Compact Cranes](https://www.xiaoranmachinery.cn/insights/crane-luffing-vs-telescopic-boom/): Compare luffing (folded) and telescopic booms on compact spider cranes: reach, height, overhead clearance, setup space and lift cycle, so you match the boom to the job.
+- [Annual Inspection Checklist for Mini Crawler Cranes](https://www.xiaoranmachinery.cn/insights/spider-crane-annual-inspection-items/): A practical annual inspection checklist for compact spider cranes: structure, wire rope, hydraulics, outriggers, controls and records, with a log template and red flags.
 
 ## Guides — Aerial Work Platforms
 - [Crawler Platforms Outdoors: Slope, Ground and Weather Limits](https://www.xiaoranmachinery.cn/insights/crawler-platform-outdoor-use/): Tracked crawler scissor lifts handle slopes, soft ground and weather that stop wheeled platforms. Gradeability, working-slope and access data compared.
@@ -91,6 +126,14 @@
 
 - [Scissor Lift Price by Working Height: 6m, 10m and 14m Compared](https://www.xiaoranmachinery.cn/insights/scissor-lift-price-guide-by-height/): Compare scissor lift cost by working height: deck vs working height, platform size, drive type and power options that move the price. Buyer guide.
 - [Aerial Work Platform: Rent or Buy? A Break-Even Guide for Contractors](https://www.xiaoranmachinery.cn/insights/awp-rental-vs-purchase/): Decide whether to rent or buy a scissor lift or boom: utilization days, hidden hire costs, ownership expenses and a break-even method.
+- [IP Ratings on Electric Platforms: Dust and Water](https://www.xiaoranmachinery.cn/insights/awp-ip-rating-dust/): How to read IP ratings on electric access platforms: what the two digits mean for dust and water, and where ratings do and do not apply.
+- [Reading an AWP Load Chart: Platform Capacity Basics](https://www.xiaoranmachinery.cn/insights/awp-load-chart-reading/): How rated load, extension deck load, occupant count and tilt protection fit together, with published capacity figures for eleven platforms.
+- [Wind Speed Limits for Outdoor Scissor Lift Work](https://www.xiaoranmachinery.cn/insights/awp-wind-speed-limits/): Understand platform wind limits: measure at working height, read gusts, site exposure and the stop procedure — a practical outdoor AWP safety guide.
+- [Moving a Scissor Lift Through Elevators and Corridors](https://www.xiaoranmachinery.cn/insights/elevator-transport-scissor/): A dimension-and-weight checklist for taking electric scissor lifts through corridors, doorways and freight elevators, with published folded sizes.
+- [Lithium vs Lead-Acid: Is an AWP Battery Upgrade Worth It?](https://www.xiaoranmachinery.cn/insights/platform-lithium-upgrade/): Decide whether a lithium upgrade pays off on a scissor lift: duty cycle, charging, maintenance and total cost compared with lead-acid — a buyer's guide.
+- [Pothole Guards: How Scissor Lifts Stay Stable](https://www.xiaoranmachinery.cn/insights/pothole-guards-explained/): What pothole guards and rails do on a scissor lift, how they work with the chassis, and what operators should check before elevating.
+- [Crawler vs Wheeled Scissor Lift: Rough Terrain Guide](https://www.xiaoranmachinery.cn/insights/crawler-scissor-lift-rough-terrain-guide/): Compare crawler (tracked) and wheeled scissor lifts on rough terrain: ground pressure, traction, slope, transport and cost, so you match the platform to the site.
+- [CE and Export Documents for Platform Buyers: What to Request](https://www.xiaoranmachinery.cn/insights/awp-export-ce-documents/): A practical checklist of CE and export documents for aerial work platform buyers: declarations, technical files, labelling, HS codes and packing lists before shipment.
 
 ## Guides — General
 - [Machinery Export Packing Checklist for International Buyers | XIAORAN MACHINERY](https://www.xiaoranmachinery.cn/insights/machinery-export-packing-checklist/): A practical checklist for transport dimensions, loading evidence, documents and spare parts in machinery exports.
@@ -101,18 +144,3 @@
 - [FAQ](https://www.xiaoranmachinery.cn/faq/): MOQ, payment terms, lead time, shipping, warranty, spare parts.
 - [Contact](https://www.xiaoranmachinery.cn/contact/): inquiry form, email and WhatsApp; replies within one business day.
 - [Facebook Page](https://www.facebook.com/profile.php?id=61591936822342): official company page.
-- [Tires vs Tracks: 5-Year Cost for Skid Steer Loaders](https://www.xiaoranmachinery.cn/insights/tire-vs-track-cost/): Compare tires vs tracks on skid steer loaders over five years: purchase price, service life, fuel use, ground damage and resale value.
-- [Luffing vs Telescopic Boom on Compact Cranes](https://www.xiaoranmachinery.cn/insights/crane-luffing-vs-telescopic-boom/): Compare luffing (folded) and telescopic booms on compact spider cranes: reach, height, overhead clearance, setup space and lift cycle.
-- [Annual Inspection Checklist for Mini Crawler Cranes](https://www.xiaoranmachinery.cn/insights/spider-crane-annual-inspection-items/): A practical annual inspection checklist for compact spider cranes: structure, wire rope, hydraulics, outriggers, controls and records.
-- [Crawler vs Wheeled Scissor Lift: Rough Terrain Guide](https://www.xiaoranmachinery.cn/insights/crawler-scissor-lift-rough-terrain-guide/): Compare crawler (tracked) and wheeled scissor lifts on rough terrain: ground pressure, traction, slope, transport and cost.
-- [CE and Export Documents for Platform Buyers: What to Request](https://www.xiaoranmachinery.cn/insights/awp-export-ce-documents/): A practical checklist of CE and export documents for aerial work platform buyers: declarations, technical files, labelling and packing lists.
-- Diesel vs Electric Core Rigs: Which Power Fits Your Site?: https://www.xiaoranmachinery.cn/insights/exploration-rig-power-options/
-- Can a Mineral Rig Do Geotechnical Coring? Dual-Use Guide: https://www.xiaoranmachinery.cn/insights/spot-geotechnical-coring-rig/
-- Quick Couplers: Swap Skid Steer Attachments Safely: https://www.xiaoranmachinery.cn/insights/quick-coupler/
-- How a Skid Steer Is Packed for Overseas Shipping: https://www.xiaoranmachinery.cn/insights/export-crate-skid-steer/
-- Spider Crane Maintenance Intervals: An Owner's Schedule: https://www.xiaoranmachinery.cn/insights/spider-crane-maintenance-interval/
-- Lifting Steel Beams Indoors with a Spider Crane: https://www.xiaoranmachinery.cn/insights/lifting-steel-beams-indoor/
-- Lithium vs Lead-Acid: Is an AWP Battery Upgrade Worth It?: https://www.xiaoranmachinery.cn/insights/platform-lithium-upgrade/
-- Wind Speed Limits for Outdoor Scissor Lift Work: https://www.xiaoranmachinery.cn/insights/awp-wind-speed-limits/
-- HQ, NQ and PQ Core Barrel Sizes: Matching Core Diameter to Your Goals: https://www.xiaoranmachinery.cn/insights/hq-nq-pq-core-barrel-sizes/
-- Diamond Core Bit Selection by Formation Hardness: https://www.xiaoranmachinery.cn/insights/diamond-bit-selection-guide/
